@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahil’s job search, live</title>
+<meta name="description" content="A live tracker of Sahil Manikshete’s job applications: roles, domains, places and progress.">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#070919">
+<meta property="og:title" content="Sahil’s job search, live">
+<meta property="og:description" content="Every application, by role, domain and place.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/chakra-petch-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the dashboard</a>
+<nav aria-label="Sections">
+  <a class="brand" href="#top">Sahil Manikshete</a>
+  <div class="links">
+    <a href="#progress">Progress</a>
+    <a href="#roles">Roles</a>
+    <a href="#domains">Domains</a>
+    <a href="#map">Map</a>
+    <a href="#applications">Applications</a>
+  </div>
+  <p class="live" id="live" role="status"><i></i><span>Loading</span></p>
+</nav>
+
+<main id="main">
+  <header class="hero" id="top">
+    <div class="intro">
+      <h1>My job search, live</h1>
+      <p class="lead"><b data-n="submitted">–</b> applications to <b data-n="companies">–</b> companies in <b data-n="domains">–</b> domains and <b data-n="states">–</b> states so far. This page updates itself as I apply.</p>
+      <div class="tiles">
+        <div class="card tile"><span>Applications</span><strong data-n="submitted">–</strong><span><b data-n="latest">–</b> on <b data-n="latestDay">–</b></span></div>
+        <div class="card tile"><span>Last 7 days</span><strong data-n="week">–</strong><span><b data-n="perDay">–</b> a day on average</span></div>
+        <div class="card tile hi"><span>Interviews</span><strong data-n="interviews">–</strong><span><b data-n="offers">–</b> offers</span></div>
+      </div>
+      <div class="card outcome">
+        <h2>Where they stand</h2>
+        <div class="split" id="split" role="img"></div>
+        <ul class="key">
+          <li><i class="k-a"></i>Waiting <b data-n="waiting">–</b></li>
+          <li><i class="k-hi"></i>Interview or offer <b data-n="good">–</b></li>
+          <li><i class="k-bad"></i>Rejected <b data-n="rejected">–</b></li>
+        </ul>
+      </div>
+    </div>
+    <section class="card">
+      <h2>Every application, by role</h2>
+      <p class="note">Each dot is one application, with the newest at the outside</p>
+      <div class="chart" id="radar"></div>
+      <ul class="key"><li><i class="k-hi dot"></i>Latest day</li><li><i class="k-a dot"></i>Earlier</li></ul>
+    </section>
+  </header>
+
+  <div class="two" id="progress">
+    <section class="card"><h2>Applications per day</h2><p class="note">Last 21 days</p><div class="chart" id="daily"></div></section>
+    <section class="card"><h2>Total over time</h2><p class="note" id="undated"></p><div class="chart" id="running"></div></section>
+  </div>
+
+  <div class="two">
+    <section class="card" id="roles"><h2>Roles</h2><p class="note">Press one to list those applications</p><div class="bars" id="by-family"></div></section>
+    <section class="card" id="domains"><h2>Domains</h2><p class="note">What each company does</p><div class="bars" id="by-domain"></div></section>
+  </div>
+
+  <section class="card" id="map">
+    <h2>Where the jobs are</h2>
+    <p class="note">First location in each posting. Press a state to list its applications</p>
+    <div class="mapwrap"><div class="chart" id="states"></div><div class="bars" id="by-place"></div></div>
+  </section>
+
+  <section class="card" id="applications">
+    <h2>Applications</h2>
+    <p class="note" id="count" role="status"></p>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search company, role or place" aria-label="Search applications">
+      <select id="f-family" aria-label="Role"></select>
+      <select id="f-domain" aria-label="Domain"></select>
+      <select id="f-place" aria-label="Place"></select>
+      <button type="button" id="clear">Clear</button>
+    </div>
+    <div class="scroll" tabindex="0" role="region" aria-label="Applications table">
+      <table>
+        <thead><tr>
+          <th aria-sort="none"><button type="button" data-sort="company">Company</button></th>
+          <th aria-sort="none"><button type="button" data-sort="role">Role</button></th>
+          <th aria-sort="none"><button type="button" data-sort="domain">Domain</button></th>
+          <th aria-sort="none"><button type="button" data-sort="place">Place</button></th>
+          <th aria-sort="descending"><button type="button" data-sort="date">Applied</button></th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Interviews and rejections are shown only as totals. Roles and domains are my own grouping.</p>
+  <p><a href="https://sahil-manikshete.netlify.app/">My portfolio</a> <a href="https://github.com/Sahil4504/jobtracker">Source code</a></p>
+</footer>
+<noscript><p class="noscript">This page needs JavaScript to draw the charts.</p></noscript>
+<script src="vendor/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

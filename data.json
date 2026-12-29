@@ -1,0 +1,867 @@
+{
+ "totals": {
+  "waiting": 97,
+  "interviews": 1,
+  "offers": 0,
+  "rejected": 9
+ },
+ "jobs": [
+  {
+   "company": "Blackstone",
+   "role": "AI Engineer, Analyst - Data Analytics & AI",
+   "family": "AI engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "New York",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "CoreWeave",
+   "role": "Associate AI Operations Engineer",
+   "family": "AI engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Elliott Davis",
+   "role": "Associate Data Engineer",
+   "family": "Data engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "South Carolina",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Exa",
+   "role": "Research Engineer, Generalist",
+   "family": "Research",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Faros AI",
+   "role": "Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Fin (formerly Intercom)",
+   "role": "GTM Data Scientist",
+   "family": "Data scientist",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Flatiron Health",
+   "role": "Applied AI Data Scientist",
+   "family": "Data scientist",
+   "domain": "Healthcare and biotech",
+   "place": "New York",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "hyperexponential",
+   "role": "Agent Builder",
+   "family": "Forward deployed and solutions",
+   "domain": "Finance, insurance and accounting",
+   "place": "New York",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Kira",
+   "role": "Software Engineer (Entry Level)",
+   "family": "Software engineer",
+   "domain": "Education and careers",
+   "place": "New York",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Mariana Minerals",
+   "role": "Machine Learning Engineer",
+   "family": "Machine learning engineer",
+   "domain": "Energy, climate and materials",
+   "place": "Michigan",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Moab",
+   "role": "Data & AI Analyst",
+   "family": "Data analyst",
+   "domain": "Property, construction and home services",
+   "place": "New York",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Netic",
+   "role": "Forward Deployed Engineer (New Grad)",
+   "family": "Forward deployed and solutions",
+   "domain": "Property, construction and home services",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Numeric",
+   "role": "Software Engineer, Applied AI",
+   "family": "AI engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Parallel Web Systems",
+   "role": "Early Career Software Engineer, Product Engineering",
+   "family": "Software engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Siemens (Mendix)",
+   "role": "Enterprise AI Engineer - Americas - Intelligence Center X",
+   "family": "Forward deployed and solutions",
+   "domain": "Business software",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Sim",
+   "role": "Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "The Voleon Group",
+   "role": "Data Scientist",
+   "family": "Data scientist",
+   "domain": "Finance, insurance and accounting",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "TSMC Arizona",
+   "role": "AI Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Chips and manufacturing",
+   "place": "Arizona",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Verkada",
+   "role": "Backend Software Engineer, University Graduate 2027",
+   "family": "Software engineer",
+   "domain": "Security and identity",
+   "place": "California",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "AfterQuery",
+   "role": "Research - Benchmarks",
+   "family": "Research",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Avante",
+   "role": "Product Engineer, Agent Experience",
+   "family": "Software engineer",
+   "domain": "Business software",
+   "place": "Washington",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Commure",
+   "role": "Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Healthcare and biotech",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Context Labs",
+   "role": "Data Scientist - Energy (Oil & Gas)",
+   "family": "Data scientist",
+   "domain": "Energy, climate and materials",
+   "place": "Texas",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Distyl AI",
+   "role": "Applied AI Researcher, Benchmarking",
+   "family": "Research",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Handshake",
+   "role": "Machine Learning Engineer I (Growth Relevance)",
+   "family": "Machine learning engineer",
+   "domain": "Education and careers",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "HUD",
+   "role": "Research Engineer, Benchmarks",
+   "family": "Research",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Johnson Controls",
+   "role": "AI/ML Engineer",
+   "family": "AI engineer",
+   "domain": "Chips and manufacturing",
+   "place": "Pennsylvania",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Mechanize",
+   "role": "Junior Software Engineer",
+   "family": "Software engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Nooks",
+   "role": "Software Engineer, New Grad",
+   "family": "Software engineer",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Nuvo",
+   "role": "New Grad AI Engineer",
+   "family": "AI engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "New York",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Oxbridge Health",
+   "role": "AI Engineer (entry level)",
+   "family": "AI engineer",
+   "domain": "Healthcare and biotech",
+   "place": "Connecticut",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Palantir",
+   "role": "Forward Deployed Software Engineer, New Grad - Commercial",
+   "family": "Forward deployed and solutions",
+   "domain": "Business software",
+   "place": "Illinois",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Pinecone",
+   "role": "Associate Field Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "AI labs and infrastructure",
+   "place": "New York",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Prime Intellect",
+   "role": "Research Engineer - Data and Evaluation",
+   "family": "Research",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Slate Automotive",
+   "role": "AI/ML Engineer",
+   "family": "AI engineer",
+   "domain": "Cars and robotics",
+   "place": "Michigan",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Sola",
+   "role": "Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Business software",
+   "place": "New York",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Specialized",
+   "role": "Early Career Data Engineer",
+   "family": "Data engineer",
+   "domain": "Retail, food and consumer",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Tennr",
+   "role": "Associate Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Healthcare and biotech",
+   "place": "New York",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Vals AI",
+   "role": "Platform Engineer (early career)",
+   "family": "Software engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Actively AI",
+   "role": "Applied Research Engineer, Recent Grad",
+   "family": "Research",
+   "domain": "Business software",
+   "place": "New York",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Algorized",
+   "role": "Data Scientist, Wireless People Sensing",
+   "family": "Data scientist",
+   "domain": "Cars and robotics",
+   "place": "California",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "ByteDance",
+   "role": "Agent Evaluation & Evolution Machine Learning Engineer Graduate (AML-Ark-US) - 2027 Start",
+   "family": "Machine learning engineer",
+   "domain": "Social media and advertising",
+   "place": "California",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Dell Technologies",
+   "role": "Applied Data Scientist, User Insights",
+   "family": "Data scientist",
+   "domain": "Business software",
+   "place": "Texas",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Deploy (Hive)",
+   "role": "Machine Learning Engineer",
+   "family": "Machine learning engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "Washington",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Fullstory",
+   "role": "Data Engineer",
+   "family": "Data engineer",
+   "domain": "Business software",
+   "place": "Georgia",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Garner Health",
+   "role": "Associate Applied Scientist",
+   "family": "Research",
+   "domain": "Healthcare and biotech",
+   "place": "New York",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "January",
+   "role": "Applied Scientist, Machine Learning",
+   "family": "Research",
+   "domain": "Finance, insurance and accounting",
+   "place": "New York",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Lilac Solutions",
+   "role": "Applied AI Engineer",
+   "family": "AI engineer",
+   "domain": "Energy, climate and materials",
+   "place": "California",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Minth Group",
+   "role": "AI Engineer - Embedded Enablement & Agentic AI",
+   "family": "AI engineer",
+   "domain": "Cars and robotics",
+   "place": "Michigan",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Morningstar",
+   "role": "Morningstar Development Program: Associate Software Engineer (Central Tech AI)",
+   "family": "AI engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "Illinois",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Quantifind",
+   "role": "Associate Data Scientist",
+   "family": "Data scientist",
+   "domain": "Finance, insurance and accounting",
+   "place": "California",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "Stitch Fix",
+   "role": "Data Scientist (Logistics Algorithms)",
+   "family": "Data scientist",
+   "domain": "Retail, food and consumer",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-27"
+  },
+  {
+   "company": "42dot",
+   "role": "Machine Learning Engineer, Autonomy",
+   "family": "Machine learning engineer",
+   "domain": "Cars and robotics",
+   "place": "California",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Anthropic",
+   "role": "Associate Applied AI, Rotational Program",
+   "family": "AI engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Aurora",
+   "role": "Data Scientist",
+   "family": "Data scientist",
+   "domain": "Cars and robotics",
+   "place": "Pennsylvania",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "C3 AI",
+   "role": "Forward Deployed Engineer, New Grad 2027",
+   "family": "Forward deployed and solutions",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Cadence",
+   "role": "AI Engineer, Ontologies & Knowledge Graphs",
+   "family": "AI engineer",
+   "domain": "Chips and manufacturing",
+   "place": "Michigan",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Cresta",
+   "role": "Applied Data Scientist",
+   "family": "Data scientist",
+   "domain": "Business software",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "DESRI",
+   "role": "Analyst or Associate, AI Engineer",
+   "family": "AI engineer",
+   "domain": "Energy, climate and materials",
+   "place": "New York",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Empire State Realty Trust",
+   "role": "Applied AI Engineer",
+   "family": "AI engineer",
+   "domain": "Property, construction and home services",
+   "place": "New York",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Mortenson",
+   "role": "Data Scientist - Data Acquisition and Automation",
+   "family": "Data scientist",
+   "domain": "Property, construction and home services",
+   "place": "Minnesota",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Nextpower",
+   "role": "Forward Deployed Engineer (AI)",
+   "family": "Forward deployed and solutions",
+   "domain": "Energy, climate and materials",
+   "place": "California",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Northeastern University",
+   "role": "ML Performance Engineer, Agentic Systems and Physical AI",
+   "family": "Machine learning engineer",
+   "domain": "Education and careers",
+   "place": "Massachusetts",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Parambil",
+   "role": "Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Consulting, legal and public sector",
+   "place": "New York",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Quora",
+   "role": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
+   "family": "Machine learning engineer",
+   "domain": "Social media and advertising",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "SharkNinja",
+   "role": "Forward Deployed Engineer - Entry Level",
+   "family": "Forward deployed and solutions",
+   "domain": "Retail, food and consumer",
+   "place": "Massachusetts",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Shipt",
+   "role": "Data Scientist-1",
+   "family": "Data scientist",
+   "domain": "Retail, food and consumer",
+   "place": "California",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "The Home Depot",
+   "role": "Machine Learning Engineer II (Remote)",
+   "family": "Machine learning engineer",
+   "domain": "Retail, food and consumer",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "University of Chicago",
+   "role": "Data Science Associate, Climate Institute",
+   "family": "Data scientist",
+   "domain": "Education and careers",
+   "place": "Illinois",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Upstart",
+   "role": "Applied Scientist",
+   "family": "Research",
+   "domain": "Finance, insurance and accounting",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "US Foods",
+   "role": "Data Scientist",
+   "family": "Data scientist",
+   "domain": "Retail, food and consumer",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Worldpac",
+   "role": "Associate AI Engineer",
+   "family": "AI engineer",
+   "domain": "Cars and robotics",
+   "place": "Illinois",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "Databricks",
+   "role": "AI FDE (Forward Deployed Engineer), Master's/PhD New Grad (2027)",
+   "family": "Forward deployed and solutions",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "DataVisor",
+   "role": "Data Scientist (Entry Level) - LLMs for Fraud Detection",
+   "family": "Data scientist",
+   "domain": "Finance, insurance and accounting",
+   "place": "California",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Exelixis",
+   "role": "Engineer I - AI and Agentics",
+   "family": "AI engineer",
+   "domain": "Healthcare and biotech",
+   "place": "California",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "iManage",
+   "role": "Applied AI Engineer (New or Recent Grad)",
+   "family": "AI engineer",
+   "domain": "Business software",
+   "place": "Illinois",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Little Caesars",
+   "role": "Applied AI Engineer I",
+   "family": "AI engineer",
+   "domain": "Retail, food and consumer",
+   "place": "Michigan",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Parasail",
+   "role": "Forward Deploy Engineer, Model Inference (New Graduate '27)",
+   "family": "Forward deployed and solutions",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "SambaNova",
+   "role": "Machine Learning Engineer - New Grad",
+   "family": "Machine learning engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "Texas",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Sierra",
+   "role": "Software Engineer, Agent (New Grad 2027)",
+   "family": "Software engineer",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Adobe",
+   "role": "2027 University Graduate - Machine Learning Engineer",
+   "family": "Machine learning engineer",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Ande",
+   "role": "Software Engineer, AI (Early Career)",
+   "family": "AI engineer",
+   "domain": "Business software",
+   "place": "New York",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Applied Intuition",
+   "role": "Forward Deployed Engineer - New Grad (2027)",
+   "family": "Forward deployed and solutions",
+   "domain": "Cars and robotics",
+   "place": "California",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Axos Bank",
+   "role": "AI Engineer (Commercial Banking)",
+   "family": "AI engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "California",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Cogent Security",
+   "role": "Forward Deployed Agent Engineer, Early Career",
+   "family": "Forward deployed and solutions",
+   "domain": "Security and identity",
+   "place": "New York",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Goaly",
+   "role": "Applied AI Engineer - Early Career",
+   "family": "AI engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "ID.me",
+   "role": "Summer 2027 - Data Scientist (New Grad)",
+   "family": "Data scientist",
+   "domain": "Security and identity",
+   "place": "California",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Micron Technology",
+   "role": "New College Grad - AI Engineer",
+   "family": "AI engineer",
+   "domain": "Chips and manufacturing",
+   "place": "Idaho",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Aflac",
+   "role": "AI Applied Engineer II (Agentic AI)",
+   "family": "AI engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Amgen",
+   "role": "Associate Data Scientist",
+   "family": "Data scientist",
+   "domain": "Healthcare and biotech",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Cognitiv",
+   "role": "Software Engineer, ML Infrastructure (New Grad 2027)",
+   "family": "Machine learning engineer",
+   "domain": "Social media and advertising",
+   "place": "California",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Endeavor AI",
+   "role": "Forward Deployed Engineer, 2027 Graduate",
+   "family": "Forward deployed and solutions",
+   "domain": "Business software",
+   "place": "Illinois",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Global Lending Services",
+   "role": "Data Scientist - December 2026 - May 2027 Grads",
+   "family": "Data scientist",
+   "domain": "Finance, insurance and accounting",
+   "place": "South Carolina",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Latitude AI",
+   "role": "Machine Learning Engineer, Perception and Autonomy",
+   "family": "Machine learning engineer",
+   "domain": "Cars and robotics",
+   "place": "Michigan",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "CSpring",
+   "role": "AI Developer",
+   "family": "AI engineer",
+   "domain": "Consulting, legal and public sector",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-17"
+  },
+  {
+   "company": "Deloitte",
+   "role": "Data and AI Engineer (Data Engineer II)",
+   "family": "Data engineer",
+   "domain": "Consulting, legal and public sector",
+   "place": "Washington DC",
+   "date": "2026-12-13"
+  },
+  {
+   "company": "Intermountain Health",
+   "role": "AI/ML Engineer 1 (Remote)",
+   "family": "AI engineer",
+   "domain": "Healthcare and biotech",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-13"
+  },
+  {
+   "company": "Chemours",
+   "role": "AI & Data Science Intern",
+   "family": "Data scientist",
+   "domain": "Energy, climate and materials",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-08-31"
+  },
+  {
+   "company": "Domino's Pizza",
+   "role": "Data Scientist",
+   "family": "Data scientist",
+   "domain": "Retail, food and consumer",
+   "place": "Michigan",
+   "date": "2026-08-31"
+  },
+  {
+   "company": "Huntington Bancshares",
+   "role": "Summer 2027 Data and Analytics Internship",
+   "family": "Data analyst",
+   "domain": "Finance, insurance and accounting",
+   "place": "Michigan",
+   "date": "2026-08-31"
+  },
+  {
+   "company": "American Electric Power",
+   "role": "Data Scientist Associate",
+   "family": "Data scientist",
+   "domain": "Energy, climate and materials",
+   "place": "Indiana",
+   "date": ""
+  },
+  {
+   "company": "ButcherBox",
+   "role": "Data Scientist I",
+   "family": "Data scientist",
+   "domain": "Retail, food and consumer",
+   "place": "Massachusetts",
+   "date": ""
+  },
+  {
+   "company": "CVS Health",
+   "role": "Data Science Analyst (Remote)",
+   "family": "Data scientist",
+   "domain": "Healthcare and biotech",
+   "place": "Remote or anywhere in the US",
+   "date": ""
+  },
+  {
+   "company": "Johnson & Johnson",
+   "role": "Quality Data Science Co-op - Spring 2027",
+   "family": "Data scientist",
+   "domain": "Healthcare and biotech",
+   "place": "Ohio",
+   "date": ""
+  },
+  {
+   "company": "Johnson & Johnson",
+   "role": "Data Science Co-op - Spring 2027",
+   "family": "Data scientist",
+   "domain": "Healthcare and biotech",
+   "place": "Ohio",
+   "date": ""
+  },
+  {
+   "company": "Republic Services",
+   "role": "Data Scientist I",
+   "family": "Data scientist",
+   "domain": "Energy, climate and materials",
+   "place": "Arizona",
+   "date": ""
+  },
+  {
+   "company": "StepStone Group",
+   "role": "Analyst, Dashboard Development",
+   "family": "Data analyst",
+   "domain": "Finance, insurance and accounting",
+   "place": "California",
+   "date": ""
+  }
+ ],
+ "updated": "2026-12-29T20:52:18Z"
+}
