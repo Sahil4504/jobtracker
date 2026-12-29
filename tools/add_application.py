@@ -5,7 +5,7 @@
 """
 import argparse
 from datetime import date
-from site_data import DOMAINS, FAMILIES, key, load, save
+from site_data import DOMAINS, FAMILIES, load, same, save
 
 p = argparse.ArgumentParser()
 p.add_argument("--company", required=True)
@@ -18,7 +18,7 @@ a = p.parse_args()
 assert a.date <= date.today(), "that date is in the future"
 data = load()
 for j in data["jobs"]:
-    if key(j["company"]) == key(a.company) and (not j["date"] or abs((a.date - date.fromisoformat(j["date"])).days) <= 7):
+    if same(j["company"], a.company) and (not j["date"] or abs((a.date - date.fromisoformat(j["date"])).days) <= 7):
         print(f"skipped: {j['company']} is already listed ({j['date'] or 'no date'})")
         break
 else:

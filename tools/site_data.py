@@ -14,8 +14,24 @@ DOMAINS = ("AI labs and infrastructure", "Business software", "Finance, insuranc
 TOTALS = ("waiting", "interviews", "offers", "rejected")
 
 
-def key(company):
-    return re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", company.lower()))
+def names(company):
+    """Every name a company goes by here: 'Fin (formerly Intercom)' gives fin and intercom."""
+    parts = [re.sub(r"\(.*?\)", " ", company), *re.findall(r"\((.*?)\)", company)]
+    words = [[w for w in re.findall(r"[a-z0-9]+", p.lower()) if w not in ("the", "formerly", "inc", "llc", "corp")] for p in parts]
+    return [w for w in words if w]
+
+
+def same(a, b):
+    """True when two names look like one company: 'Exa' and 'Exa Labs', 'Slate Auto' and 'Slate Automotive'."""
+    for x in names(a):
+        for y in names(b):
+            short, long = sorted((x, y), key=len)
+            if long[:len(short)] == short:
+                return True
+            short, long = sorted(("".join(x), "".join(y)), key=len)
+            if len(short) >= 5 and long.startswith(short):
+                return True
+    return False
 
 
 def load():
