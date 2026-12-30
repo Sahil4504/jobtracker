@@ -1,11 +1,83 @@
 {
  "totals": {
-  "waiting": 94,
+  "waiting": 102,
   "interviews": 1,
   "offers": 0,
   "rejected": 12
  },
  "jobs": [
+  {
+   "company": "Artefact",
+   "role": "AI Applied Engineer Jr",
+   "family": "AI engineer",
+   "domain": "Consulting, legal and public sector",
+   "place": "New York",
+   "date": "2026-12-30",
+   "auto": true
+  },
+  {
+   "company": "Bertram Capital",
+   "role": "Forward Deployed AI Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Finance, insurance and accounting",
+   "place": "California",
+   "date": "2026-12-30",
+   "auto": true
+  },
+  {
+   "company": "Loop",
+   "role": "2027 New Grad | AI Software Engineer (Chicago)",
+   "family": "Software engineer",
+   "domain": "Business software",
+   "place": "Illinois",
+   "date": "2026-12-30",
+   "auto": true
+  },
+  {
+   "company": "StubHub",
+   "role": "Analytics Engineer I - FinTech",
+   "family": "Data engineer",
+   "domain": "Retail, food and consumer",
+   "place": "New York",
+   "date": "2026-12-30",
+   "auto": true
+  },
+  {
+   "company": "SuperApp",
+   "role": "Software Engineer - Early Careers",
+   "family": "Software engineer",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-30",
+   "auto": true
+  },
+  {
+   "company": "Together AI",
+   "role": "Software Engineer, New Grad (2027)",
+   "family": "Software engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-30",
+   "auto": true
+  },
+  {
+   "company": "Trunk Tools",
+   "role": "Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Property, construction and home services",
+   "place": "New York",
+   "date": "2026-12-30",
+   "auto": true
+  },
+  {
+   "company": "UnitedHealth Group (Optum)",
+   "role": "AI/ML Engineer",
+   "family": "Machine learning engineer",
+   "domain": "Healthcare and biotech",
+   "place": "Minnesota",
+   "date": "2026-12-30",
+   "auto": true
+  },
   {
    "company": "Blackstone",
    "role": "AI Engineer, Analyst - Data Analytics & AI",
@@ -863,5 +935,5 @@
    "date": ""
   }
  ],
- "updated": "2026-12-30T19:43:56Z"
+ "updated": "2026-12-30T20:21:59Z"
 }
