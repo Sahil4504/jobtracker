@@ -1,19 +1,34 @@
 {
  "totals": {
-  "waiting": 102,
+  "waiting": 114,
   "interviews": 1,
   "offers": 0,
   "rejected": 12
  },
  "jobs": [
   {
+   "company": "Armstrong World Industries",
+   "role": "Machine Learning Engineer",
+   "family": "Machine learning engineer",
+   "domain": "Property, construction and home services",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-30"
+  },
+  {
    "company": "Artefact",
    "role": "AI Applied Engineer Jr",
    "family": "AI engineer",
    "domain": "Consulting, legal and public sector",
    "place": "New York",
-   "date": "2026-12-30",
-   "auto": true
+   "date": "2026-12-30"
+  },
+  {
+   "company": "AstraZeneca",
+   "role": "Graduate Programme, Data Sciences and AI",
+   "family": "Data scientist",
+   "domain": "Healthcare and biotech",
+   "place": "Massachusetts",
+   "date": "2026-12-30"
   },
   {
    "company": "Bertram Capital",
@@ -21,35 +36,111 @@
    "family": "Forward deployed and solutions",
    "domain": "Finance, insurance and accounting",
    "place": "California",
-   "date": "2026-12-30",
-   "auto": true
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Capco",
+   "role": "Mid Level AI Engineer",
+   "family": "AI engineer",
+   "domain": "Consulting, legal and public sector",
+   "place": "Florida",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "CDPHP",
+   "role": "AI Engineer I",
+   "family": "AI engineer",
+   "domain": "Healthcare and biotech",
+   "place": "New York",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "eClerx",
+   "role": "AI Engineer",
+   "family": "AI engineer",
+   "domain": "Consulting, legal and public sector",
+   "place": "New York",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Hyphenate",
+   "role": "Software Engineer, Early Career",
+   "family": "Software engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "New York",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Legora",
+   "role": "Junior/Mid-level Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Business software",
+   "place": "New York",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Lingopal",
+   "role": "AI Engineer (Early Career)",
+   "family": "AI engineer",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-30"
   },
   {
    "company": "Loop",
-   "role": "2027 New Grad | AI Software Engineer (Chicago)",
-   "family": "Software engineer",
+   "role": "2027 New Grad, AI Software Engineer (Chicago)",
+   "family": "AI engineer",
    "domain": "Business software",
    "place": "Illinois",
-   "date": "2026-12-30",
-   "auto": true
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Nexus",
+   "role": "Forward Deployed Engineer",
+   "family": "Forward deployed and solutions",
+   "domain": "Chips and manufacturing",
+   "place": "California",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "OpenSesame",
+   "role": "Applied AI Engineer, Internal Automation",
+   "family": "AI engineer",
+   "domain": "Business software",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Optum (UnitedHealth Group)",
+   "role": "AI/ML Engineer",
+   "family": "AI engineer",
+   "domain": "Healthcare and biotech",
+   "place": "Minnesota",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Reducto",
+   "role": "Backend/AI Engineer",
+   "family": "AI engineer",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-30"
   },
   {
    "company": "StubHub",
-   "role": "Analytics Engineer I - FinTech",
-   "family": "Data engineer",
+   "role": "Analytics Engineer I, FinTech",
+   "family": "Data analyst",
    "domain": "Retail, food and consumer",
    "place": "New York",
-   "date": "2026-12-30",
-   "auto": true
+   "date": "2026-12-30"
   },
   {
    "company": "SuperApp",
-   "role": "Software Engineer - Early Careers",
+   "role": "Software Engineer, Early Careers",
    "family": "Software engineer",
    "domain": "Business software",
    "place": "California",
-   "date": "2026-12-30",
-   "auto": true
+   "date": "2026-12-30"
   },
   {
    "company": "Together AI",
@@ -57,8 +148,15 @@
    "family": "Software engineer",
    "domain": "AI labs and infrastructure",
    "place": "California",
-   "date": "2026-12-30",
-   "auto": true
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Trace Labs",
+   "role": "Machine Learning Engineer, Applied",
+   "family": "Machine learning engineer",
+   "domain": "Cars and robotics",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-30"
   },
   {
    "company": "Trunk Tools",
@@ -66,17 +164,7 @@
    "family": "Forward deployed and solutions",
    "domain": "Property, construction and home services",
    "place": "New York",
-   "date": "2026-12-30",
-   "auto": true
-  },
-  {
-   "company": "UnitedHealth Group (Optum)",
-   "role": "AI/ML Engineer",
-   "family": "Machine learning engineer",
-   "domain": "Healthcare and biotech",
-   "place": "Minnesota",
-   "date": "2026-12-30",
-   "auto": true
+   "date": "2026-12-30"
   },
   {
    "company": "Blackstone",
@@ -935,5 +1023,5 @@
    "date": ""
   }
  ],
- "updated": "2026-12-30T20:21:59Z"
+ "updated": "2026-12-30T20:57:37Z"
 }
