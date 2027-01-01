@@ -1,11 +1,171 @@
 {
  "totals": {
-  "waiting": 111,
+  "waiting": 128,
   "interviews": 0,
   "offers": 0,
-  "rejected": 16
+  "rejected": 19
  },
  "jobs": [
+  {
+   "company": "Abby Care",
+   "role": "Applied AI Engineer",
+   "family": "AI engineer",
+   "domain": "Healthcare and biotech",
+   "place": "California",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Aflac",
+   "role": "IT Data Engineer I (AI/LLM)",
+   "family": "Data engineer",
+   "domain": "Finance, insurance and accounting",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career 2027",
+   "family": "Machine learning engineer",
+   "domain": "Retail, food and consumer",
+   "place": "Washington",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Amazon Web Services",
+   "role": "Forward Deployed Engineer, AWS SDE Early Career 2027",
+   "family": "Forward deployed and solutions",
+   "domain": "AI labs and infrastructure",
+   "place": "Massachusetts",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Andromeda Surgical",
+   "role": "Machine Learning Engineer",
+   "family": "Machine learning engineer",
+   "domain": "Healthcare and biotech",
+   "place": "California",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Avera Health",
+   "role": "Data Scientist",
+   "family": "Data scientist",
+   "domain": "Healthcare and biotech",
+   "place": "Other",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Bluesight",
+   "role": "Data Engineer",
+   "family": "Data engineer",
+   "domain": "Healthcare and biotech",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Bunkerhill Health",
+   "role": "Agent Researcher",
+   "family": "Research",
+   "domain": "Healthcare and biotech",
+   "place": "California",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "CoorsTek",
+   "role": "Data Engineer I",
+   "family": "Data engineer",
+   "domain": "Chips and manufacturing",
+   "place": "Colorado",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Eight Sleep",
+   "role": "New Grad, Engineering (full-time)",
+   "family": "Software engineer",
+   "domain": "Retail, food and consumer",
+   "place": "New York",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Ema",
+   "role": "Software Engineer, Machine Learning",
+   "family": "Machine learning engineer",
+   "domain": "Business software",
+   "place": "California",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Gauntlet",
+   "role": "Research Engineer",
+   "family": "Research",
+   "domain": "Finance, insurance and accounting",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Intel",
+   "role": "AI Frameworks Engineer",
+   "family": "AI engineer",
+   "domain": "Chips and manufacturing",
+   "place": "California",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Internet Brands",
+   "role": "Associate AI Software Engineer",
+   "family": "AI engineer",
+   "domain": "Social media and advertising",
+   "place": "California",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Lumen Technologies",
+   "role": "Software Engineer II, AI-Native Development & Rapid Prototyping",
+   "family": "AI engineer",
+   "domain": "Business software",
+   "place": "Remote or anywhere in the US",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Manulife / John Hancock",
+   "role": "Associate Data Scientist",
+   "family": "Data scientist",
+   "domain": "Finance, insurance and accounting",
+   "place": "Massachusetts",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "MISO Energy",
+   "role": "Data Scientist II, Forward Market Solutions",
+   "family": "Data scientist",
+   "domain": "Energy, climate and materials",
+   "place": "Indiana",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "OpenBots",
+   "role": "Junior AI Engineer, Voice AI & Generative AI",
+   "family": "AI engineer",
+   "domain": "Business software",
+   "place": "Florida",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "OUTFRONT Media",
+   "role": "Data Engineer",
+   "family": "Data engineer",
+   "domain": "Social media and advertising",
+   "place": "New York",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Preference Model",
+   "role": "Member of Technical Staff, Evals & Environments, New Graduates",
+   "family": "Research",
+   "domain": "AI labs and infrastructure",
+   "place": "California",
+   "date": "2026-12-31"
+  },
   {
    "company": "Armstrong World Industries",
    "role": "Machine Learning Engineer",
@@ -1023,5 +1183,5 @@
    "date": ""
   }
  ],
- "updated": "2026-12-31T18:58:42Z"
+ "updated": "2027-01-01T01:28:50Z"
 }
