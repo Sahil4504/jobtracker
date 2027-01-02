@@ -1,6 +1,6 @@
 {
  "totals": {
-  "waiting": 145,
+  "waiting": 146,
   "interviews": 0,
   "offers": 0,
   "rejected": 22
@@ -155,6 +155,14 @@
    "role": "Data Scientist",
    "family": "Data scientist",
    "domain": "AI labs and infrastructure",
+   "place": "Remote or anywhere in the US",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "TRM Labs",
+   "role": "AI Agent Engineer",
+   "family": "AI engineer",
+   "domain": "Business software",
    "place": "Remote or anywhere in the US",
    "date": "2027-01-01"
   },
@@ -1343,5 +1351,5 @@
    "date": ""
   }
  ],
- "updated": "2027-01-02T01:10:06Z"
+ "updated": "2027-01-02T01:22:34Z"
 }
