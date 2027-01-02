@@ -1,9 +1,9 @@
 {
  "totals": {
-  "waiting": 146,
+  "waiting": 145,
   "interviews": 0,
   "offers": 0,
-  "rejected": 21
+  "rejected": 22
  },
  "jobs": [
   {
@@ -1343,5 +1343,5 @@
    "date": ""
   }
  ],
- "updated": "2027-01-01T20:01:23Z"
+ "updated": "2027-01-02T01:10:06Z"
 }
